@@ -27,7 +27,7 @@ export function MemoryCard({ card, isFlipped, isMatched, onClick }: MemoryCardPr
         }`}
       >
         <div className="text-center">
-          <div className="text-lg md:text-xl font-bold text-blue-700 mb-2">{card.term}</div>
+          <div className="text-sm md:text-base font-bold text-blue-700 mb-2">{card.term}</div>
           <div className="text-xs md:text-sm text-slate-600">{card.definition}</div>
         </div>
       </div>
@@ -39,7 +39,7 @@ export function MemoryCard({ card, isFlipped, isMatched, onClick }: MemoryCardPr
         } ${isMatched ? "bg-green-100" : "bg-gradient-to-br from-blue-500 to-blue-700"}`}
       >
         <div className="flex flex-col items-center justify-center gap-1">
-          <div className="text-2xl md:text-3xl font-bold text-white">Σ</div>
+          <div className="text-xl md:text-2xl font-bold text-white">Σ</div>
           <div className="text-xs text-blue-100 font-semibold">Sigma</div>
         </div>
       </div>

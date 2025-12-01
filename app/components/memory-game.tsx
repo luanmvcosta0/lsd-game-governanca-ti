@@ -22,9 +22,7 @@ const CARD_PAIRS = [
   { term: "Muda", definition: "Desperdício em processos" },
   { term: "Kaizen", definition: "Melhoria contínua" },
   { term: "Controle", definition: "Gráfico de controle de processos" },
-  { term: "Variação", definition: "Mudança no processo" },
   { term: "Qualidade", definition: "Conformidade com especificações" },
-  { term: "Eficiência", definition: "Otimização de recursos" },
 ];
 
 export function MemoryGame() {
@@ -81,7 +79,7 @@ export function MemoryGame() {
   const handleCardClick = (id: number) => {
     if (!gameStarted) setGameStarted(true);
 
-    // Prevent clicking if already flipped or matched
+    // Prevent clicking already flipped or matched
     if (flipped.includes(id) || matched.includes(id)) return;
 
     // Prevent more than 2 cards flipped
@@ -90,17 +88,20 @@ export function MemoryGame() {
     const newFlipped = [...flipped, id];
     setFlipped(newFlipped);
 
-    // Check for match when 2 cards are flipped
+    // When 2 cards are flipped, compare them
     if (newFlipped.length === 2) {
-      const card1 = cards[newFlipped[0]];
-      const card2 = cards[newFlipped[1]];
+      const card1 = cards.find((c) => c.id === newFlipped[0]);
+      const card2 = cards.find((c) => c.id === newFlipped[1]);
 
-      if (card1.term === card2.term && card1.definition === card2.definition) {
-        // Match found
+      // Safety check
+      if (!card1 || !card2) return;
+
+      if (card1.term === card2.term) {
+        // Correct match
         setMatched([...matched, newFlipped[0], newFlipped[1]]);
         setFlipped([]);
       } else {
-        // No match, flip back after delay
+        // Wrong match — flip back after delay
         setTimeout(() => {
           setFlipped([]);
         }, 1000);
@@ -115,10 +116,10 @@ export function MemoryGame() {
   };
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-12">
+    <div className="max-w-6xl mx-auto px-4 py-6">
       <GameStats moves={moves} time={time} matched={matched.length / 2} total={CARD_PAIRS.length} />
 
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 mt-12 mb-12">
+      <div className="grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-3 mt-8 mb-8">
         {cards.map((card) => (
           <MemoryCard key={card.id} card={card} isFlipped={flipped.includes(card.id) || matched.includes(card.id)} isMatched={matched.includes(card.id)} onClick={() => handleCardClick(card.id)} />
         ))}
