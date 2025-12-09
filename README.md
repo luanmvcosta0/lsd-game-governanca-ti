@@ -1,38 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🧠 Σ Memory Game – Six Sigma & Qualidade
 
-## Getting Started
+Um jogo da memória interativo para aprender, praticar e reforçar conceitos de Six Sigma, Qualidade, Lean e Melhoria Contínua de forma simples e divertida.
 
-First, run the development server:
+🎮 Acesse o jogo:
+👉 https://lsd-game-governanca-ti.vercel.app/
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+📌 Sobre o Projeto
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+O Σ Memory Game foi desenvolvido como projeto acadêmico para a UNINASSAU Olinda, no curso de Sistemas da Informação – 6º Período, na disciplina de Governança em TI.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+O objetivo do projeto é demonstrar, de forma dinâmica e intuitiva, os princípios utilizados em ambientes de melhoria contínua e gestão da qualidade, aplicados no contexto de governança e eficiência de processos.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Durante o jogo, o usuário reforça conceitos fundamentais como:
 
-## Learn More
+DMAIC
 
-To learn more about Next.js, take a look at the following resources:
+Muda
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Kaizen
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Qualidade
 
-## Deploy on Vercel
+Six Sigma
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Controle estatístico
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# lsd-game-governanca-ti
-# lsd-game-governanca-ti
+Cada par correto representa uma peça importante do ciclo de melhoria, permitindo aprender enquanto joga.
+
+🎯 Objetivo
+
+Ensinar e fixar conceitos essenciais de Six Sigma e Qualidade por meio de um jogo rápido e envolvente. Ideal para:
+
+estudantes da área de tecnologia e gestão,
+
+profissionais de qualidade e governança,
+
+equipes de melhoria contínua,
+
+curiosos que aprendem melhor jogando.
+
+🕹️ Como Funciona
+
+Clique em Começar a Jogar.
+
+As cartas são embaralhadas e viradas para baixo.
+
+Encontre os pares correspondentes aos conceitos.
+
+A tela exibe:
+
+número de movimentos,
+
+tempo decorrido,
+
+porcentagem de progresso.
+
+Continue até completar todas as combinações.
+
+🧩 Conceitos Abordados
+
+O jogo aborda temas fundamentais para Governança e Qualidade:
+
+DMAIC – Define, Measure, Analyze, Improve, Control
+
+Muda – Desperdícios nos processos
+
+Kaizen – Melhoria contínua
+
+Qualidade – Conformidade com requisitos
+
+Six Sigma – 3,4 defeitos por milhão
+
+Controle – Monitoramento de processos (gráficos de controle)
+
+🛠️ Tecnologias Utilizadas
+
+Next.js
+
+React
+
+TypeScript
+
+CSS Modules / TailwindCSS / Styled Components
+
+Deploy via Vercel
+
+🚀 Deploy
+
+Você pode testar e jogar diretamente pelo link:
+🔗 https://lsd-game-governanca-ti.vercel.app/
+
+👨‍💻 Autor
+
+Desenvolvido por Luan Costa, estudante do curso de Sistemas da Informação – UNINASSAU Olinda
+Projeto apresentado na disciplina de Governança em TI (6º período).
