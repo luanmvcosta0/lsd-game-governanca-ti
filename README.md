@@ -1,96 +1,80 @@
-🧠 Σ Memory Game – Six Sigma & Qualidade
+# Σ Memory Game — Six Sigma & Qualidade
 
-Um jogo da memória interativo para aprender, praticar e reforçar conceitos de Six Sigma, Qualidade, Lean e Melhoria Contínua de forma simples e divertida.
+Jogo da memória educativo desenvolvido para a disciplina de **Governança de TI** na faculdade de Sistemas da Informação, com o objetivo de ensinar de forma divertida os principais conceitos de **Six Sigma e Qualidade de Processos**.
 
-🎮 Acesse o jogo:
-👉 https://lsd-game-governanca-ti.vercel.app/
+A proposta é aprender jogando: cada par de cartas relaciona um **termo** ao seu **conceito** — cada combinação correta representa um processo que deu certo, e cada erro, uma oportunidade de melhoria (bem no espírito da melhoria contínua ✨).
 
-📌 Sobre o Projeto
+## 🎮 Como funciona
 
-O Σ Memory Game foi desenvolvido como projeto acadêmico para a UNINASSAU Olinda, no curso de Sistemas da Informação – 6º Período, na disciplina de Governança em TI.
+1. O jogo apresenta uma tela de introdução explicando os conceitos de Sigma e Qualidade
+2. O tabuleiro é montado com **6 pares de cartas** embaralhadas (termo ↔ definição)
+3. O jogador vira duas cartas por vez tentando combinar cada termo com sua definição
+4. O jogo cronometra o **tempo** e conta o número de **jogadas**
+5. Ao encontrar todos os pares, um modal de vitória exibe o desempenho final
 
-O objetivo do projeto é demonstrar, de forma dinâmica e intuitiva, os princípios utilizados em ambientes de melhoria contínua e gestão da qualidade, aplicados no contexto de governança e eficiência de processos.
+### 🃏 Conceitos abordados nas cartas
 
-Durante o jogo, o usuário reforça conceitos fundamentais como:
+| Termo | Definição |
+|-------|-----------|
+| **DMAIC** | Define, Measure, Analyze, Improve, Control |
+| **Six Sigma** | 6 sigma = 3.4 defeitos por milhão |
+| **Muda** | Desperdício em processos |
+| **Kaizen** | Melhoria contínua |
+| **Controle** | Gráfico de controle de processos |
+| **Qualidade** | Conformidade com especificações |
 
-DMAIC
+## 🛠️ Tecnologias
 
-Muda
+- **Next.js 16** (App Router)
+- **React 19** + **TypeScript**
+- **Tailwind CSS** — estilização
+- **Radix UI / shadcn/ui** — componentes de interface
+- **Lucide React** — ícones
 
-Kaizen
+## 📁 Estrutura
 
-Qualidade
+```
+lsd-game-governanca-ti/
+├── app/
+│   ├── components/
+│   │   ├── into-screen.tsx    # Tela de introdução com explicação do jogo
+│   │   ├── memory-game.tsx    # Lógica principal (cartas, timer, jogadas)
+│   │   ├── memory-card.tsx    # Componente da carta
+│   │   ├── game-status.tsx    # Estatísticas (tempo e jogadas)
+│   │   ├── win-modal.tsx      # Modal de vitória
+│   │   └── header.tsx
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+└── package.json
+```
 
-Six Sigma
+## ▶️ Como executar
 
-Controle estatístico
+Pré-requisito: Node.js instalado
 
-Cada par correto representa uma peça importante do ciclo de melhoria, permitindo aprender enquanto joga.
+```bash
+# Clone o repositório
+git clone https://github.com/luanmvcosta0/lsd-game-governanca-ti.git
+cd lsd-game-governanca-ti
 
-🎯 Objetivo
+# Instale as dependências
+npm install
 
-Ensinar e fixar conceitos essenciais de Six Sigma e Qualidade por meio de um jogo rápido e envolvente. Ideal para:
+# Rode em modo de desenvolvimento
+npm run dev
+```
 
-estudantes da área de tecnologia e gestão,
+A aplicação ficará disponível em `http://localhost:3000`.
 
-profissionais de qualidade e governança,
+## 📚 Conceitos técnicos praticados
 
-equipes de melhoria contínua,
+- Componentização em React com **Next.js App Router**
+- Gerenciamento de estado do jogo com **`useState`** e efeitos com **`useEffect`** (timer, condição de vitória)
+- Embaralhamento e lógica de combinação de pares
+- Interfaces TypeScript para modelagem das cartas
+- Estilização com Tailwind CSS (gradientes, animações e responsividade)
 
-curiosos que aprendem melhor jogando.
+## 🎓 Contexto acadêmico
 
-🕹️ Como Funciona
-
-Clique em Começar a Jogar.
-
-As cartas são embaralhadas e viradas para baixo.
-
-Encontre os pares correspondentes aos conceitos.
-
-A tela exibe:
-
-número de movimentos,
-
-tempo decorrido,
-
-porcentagem de progresso.
-
-Continue até completar todas as combinações.
-
-🧩 Conceitos Abordados
-
-O jogo aborda temas fundamentais para Governança e Qualidade:
-
-DMAIC – Define, Measure, Analyze, Improve, Control
-
-Muda – Desperdícios nos processos
-
-Kaizen – Melhoria contínua
-
-Qualidade – Conformidade com requisitos
-
-Six Sigma – 3,4 defeitos por milhão
-
-Controle – Monitoramento de processos (gráficos de controle)
-
-🛠️ Tecnologias Utilizadas
-
-Next.js
-
-React
-
-TypeScript
-
-CSS Modules / TailwindCSS / Styled Components
-
-Deploy via Vercel
-
-🚀 Deploy
-
-Você pode testar e jogar diretamente pelo link:
-🔗 https://lsd-game-governanca-ti.vercel.app/
-
-👨‍💻 Autor
-
-Desenvolvido por Luan Costa, estudante do curso de Sistemas da Informação – UNINASSAU Olinda
-Projeto apresentado na disciplina de Governança em TI (6º período).
+Projeto desenvolvido como atividade da disciplina de **Governança de TI**, unindo tecnologia e gamificação para reforçar conceitos de qualidade e melhoria contínua de processos.
